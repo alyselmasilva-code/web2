@@ -1,0 +1,4 @@
+git push -u origin main{
+  "extends": "./tsconfig.json",
+  "exclude": ["node_modules", "test", "dist", "**/*spec.ts"]
+}
